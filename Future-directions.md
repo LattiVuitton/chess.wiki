@@ -1,0 +1,3 @@
+Board representation improvements
+
+Neural network improvements
