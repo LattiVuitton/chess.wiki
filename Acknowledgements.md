@@ -1,0 +1,1 @@
+Board position values (somewhat edited version): https://www.chessprogramming.org/Simplified_Evaluation_Function
