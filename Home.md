@@ -1,4 +1,6 @@
-# Welcome to My Chess AI Agent!
+# Welcome to My Chess AI Agent :)
+
+Link to play against agent: https://lattivuitton.github.io/chess/
 
 <img width="433" alt="image" src="https://user-images.githubusercontent.com/111042692/233845046-a5b1ef6b-05dd-4ff8-ae68-113478c34f91.png">
 
